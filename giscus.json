@@ -1,0 +1,8 @@
+{
+  "origins": [
+    "https://wrongroadsworthtaking.com",
+    "https://www.wrongroadsworthtaking.com"
+  ],
+  "originsRegex": ["http://localhost:[0-9]+"],
+  "defaultCommentOrder": "oldest"
+}
